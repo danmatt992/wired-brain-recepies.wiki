@@ -1,3 +1,5 @@
+<img src='https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.devprojournal.com%2Fnews%2Fpluralsight-adds-new-capabilities-to-flow-engineering-intelligence-solution%2F&psig=AOvVaw1nup-t9Ccc7oh1MDKpm2xp&ust=1692456328955000&source=images&cd=vfe&opi=89978449&ved=0CA0QjRxqFwoTCOisi7-55oADFQAAAAAdAAAAABAM' height='60' alt='Pluralsite Logo' />
+
 # Getting Started
 
 A landing page is a webpage designed to persuade users to take one specific action. For example, having users sign up for a newsletter, purchase a product, or RSVP for an event. Users typically arrive at landing pages via a pay-per-click advertising campaign.
