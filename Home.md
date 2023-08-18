@@ -10,3 +10,6 @@ A quick search in your web browser will tell you that some identify wiki as an a
 
 
 Wikis can be dated to 1995, when American computer programmer Ward Cunningham created a new collaborative technology for organizing information on websites. Using a Hawaiian term meaning “quick,” he called this new software WikiWikiWeb, attracted by its alliteration and also by its matching abbreviation (WWW).
+
+
+A wiki is a site that is designed for groups of people to quickly capture and share ideas by creating simple pages and linking them together.
