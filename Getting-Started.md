@@ -1,4 +1,4 @@
-<img src='https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.devprojournal.com%2Fnews%2Fpluralsight-adds-new-capabilities-to-flow-engineering-intelligence-solution%2F&psig=AOvVaw1nup-t9Ccc7oh1MDKpm2xp&ust=1692456328955000&source=images&cd=vfe&opi=89978449&ved=0CA0QjRxqFwoTCOisi7-55oADFQAAAAAdAAAAABAM' height='60' alt='Pluralsite Logo' />
+<img src='https://upload.wikimedia.org/wikipedia/commons/e/ec/Pluralsight_Logo.svg' height='60' alt='Pluralsite Logo' />
 
 # Getting Started
 
